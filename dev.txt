@@ -3,7 +3,11 @@ CS-613-MJP: DEVOPS PRACTICAL STEPS
 Git • GitHub • Bitbucket • Jenkins • Docker • Maven
 Based on the practical slips in the uploaded CS-613-MJP PDF. Repeated tasks have been combined. Only the
 operations asked in the slips are included.
+
+***
 1. GIT – REPOSITORY MANAGEMENT
+***
+
 Aim: Create a project, initialize a Git repository, stage files, commit changes, check status and differences, and view
 commit history.
 1. Create and open a project folder:
@@ -47,7 +51,11 @@ Show short commit history
 Page 2
 CS-613-MJP | DevOps Fundamentals Practical
 CS-613-MJP | DevOps Fundamentals Practical Page 3
+
+
+***
 2. GITHUB – REPOSITORY, BRANCHING AND MERGING
+***
 Aim: Create a project, push it to GitHub, create a branch, merge it into main, show commit history and pull changes.
 1. Open https://github.com, sign in, click New repository, enter the name MyProject, and create the repository.
 2. Create a local project folder:
@@ -84,8 +92,12 @@ git log --oneline
 14. Pull the latest changes to the local machine:
 git pull origin main
 Note: The GitHub repository URL must be your own repository URL. GitHub may ask you to authenticate when pushing.
+***
+
 3. BITBUCKET – REPOSITORY, BRANCHING AND PULL
 REQUEST
+***
+
 Aim: Create a Bitbucket repository, clone it, create a branch, push changes, create a pull request, review and merge.
 1. Open https://bitbucket.org, sign in, select Create repository, enter a repository name (for example, MyProject), and
 create it.
@@ -135,7 +147,12 @@ git commit -m "Updated access control details"
 git push origin main
 Page 5
 CS-613-MJP | DevOps Fundamentals Practical
+
+
+
+***
 4. JENKINS – CI/CD, WEBHOOK AND DEPLOYMENT
+***
 Aim: Configure Jenkins with Git, trigger builds using a webhook, execute build steps and deploy a web project to a local
 HTTP server.
 A. Install and configure Jenkins
@@ -192,7 +209,11 @@ page.
 Page 7
 CS-613-MJP | DevOps Fundamentals Practical
 CS-613-MJP | DevOps Fundamentals Practical Page 8
+
+
+***
 5. DOCKER – CONTAINERIZATION AND DEPLOYMENT
+**8
 Aim: Install Docker, create a Hello World HTML page, write a Dockerfile using Nginx, build and tag an image, run a
 container on port 8080, then stop and remove it.
 1. On Ubuntu, install Docker:
@@ -250,8 +271,13 @@ Remove container
 Page 9
 CS-613-MJP | DevOps Fundamentals Practical
 CS-613-MJP | DevOps Fundamentals Practical Page 10
+
+
+**
 6. MAVEN – JAVA PROJECT, POM, DEPENDENCIES AND
+
 BUILD
+***
 Aim: Create a Java project using Maven, configure pom.xml, add a dependency, compile code, run tests and generate a
 JAR file.
 1. Download and install Maven from https://maven.apache.org, extract it and configure the Maven path in environment
@@ -324,8 +350,12 @@ Remove previous build output
 Install package in local Maven repository
 Page 11
 CS-613-MJP | DevOps Fundamentals Practical
+
+
+***
 7. GITLAB – REPOSITORY, BRANCHING, MERGING AND
 PULLING
+***
 Tasks covered in the practical slips: Create a project on GitLab, push a local project to the remote repository, create a
 new branch, merge it into main, display chronological commit history, and pull changes to the local machine.
 Step 1: Create a GitLab project
